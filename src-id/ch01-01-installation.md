@@ -9,7 +9,7 @@ koneksi internet untuk mengunduhnya.
 
 Langkah-langkah berikut akan menginstal versi stabil terbaru dari Rust compiler.
 Jaminan stabilitas Rust memastikan bahwa semua contoh di buku ini yang
-compile akan tetap bisa compile dengan versi Rust yang lebih baru. Output-nya mungkin
+terkompilasi akan tetap bisa dikompilasi dengan versi Rust yang lebih baru. Output-nya mungkin
 sedikit berbeda antar versi karena Rust sering meningkatkan pesan error dan
 peringatan. Dengan kata lain, versi stabil Rust yang lebih baru yang kamu instal menggunakan
 langkah-langkah ini seharusnya bekerja sesuai harapan dengan isi buku ini.
@@ -40,7 +40,7 @@ Rust is installed now. Great!
 ```
 
 Kamu juga memerlukan sebuah _linker_, yaitu program yang digunakan Rust untuk menggabungkan
-output hasil compile menjadi satu file. Kemungkinan besar kamu sudah memilikinya. Jika kamu mendapatkan
+output hasil kompilasi menjadi satu file. Kemungkinan besar kamu sudah memilikinya. Jika kamu mendapatkan
 error linker, kamu harus menginstal C compiler, yang biasanya sudah termasuk
 linker. C compiler juga berguna karena beberapa package Rust yang umum bergantung pada
 kode C dan akan memerlukan C compiler.
