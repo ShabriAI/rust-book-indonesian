@@ -2,7 +2,7 @@
 
 Sekarang setelah kamu menginstal Rust, saatnya menulis program Rust pertamamu. Sudah menjadi tradisi ketika mempelajari bahasa baru untuk menulis program kecil yang mencetak teks `Hello, world!` ke layar, jadi kita akan melakukan hal yang sama di sini!
 
-> Catatan: Buku ini mengasumsikan kamu sudah cukup familiar dengan command line. Rust tidak memberikan tuntutan khusus tentang editor, tooling, atau lokasi kode kamu, jadi jika kamu lebih suka menggunakan IDE daripada command line, silakan gunakan IDE favoritmu. Banyak IDE sekarang memiliki dukungan Rust sampai tingkat tertentu; periksa dokumentasi IDE untuk detailnya. Tim Rust telah berfokus pada penyediaan dukungan IDE yang hebat melalui `rust-analyzer`. Lihat [Appendix D][devtools]<!-- ignore -->
+> Catatan: Buku ini mengasumsikan kamu sudah cukup familiar dengan command line. Rust tidak menuntut apa pun soal editor, tooling, atau lokasi kode kamu, jadi jika kamu lebih suka menggunakan IDE daripada command line, silakan gunakan IDE favoritmu. Banyak IDE sekarang memiliki dukungan Rust sampai tingkat tertentu; periksa dokumentasi IDE untuk detailnya. Tim Rust telah berfokus pada penyediaan dukungan IDE yang hebat melalui `rust-analyzer`. Lihat [Lampiran D][devtools]<!-- ignore -->
 > untuk detail lebih lanjut.
 
 <!-- Old headings. Do not remove or links may break. -->
@@ -51,7 +51,7 @@ fn main() {
 
 </Listing>
 
-Simpan file dan kembali ke jendela terminal kamu di direktori _~/projects/hello_world_. Di Linux atau macOS, masukkan perintah berikut untuk meng-compile dan menjalankan file:
+Simpan file dan kembali ke jendela terminal kamu di direktori _~/projects/hello_world_. Di Linux atau macOS, masukkan perintah berikut untuk mengompilasi dan menjalankan file:
 
 ```console
 $ rustc main.rs
@@ -90,7 +90,7 @@ Baris-baris ini mendefinisikan sebuah function bernama `main`. Function `main` i
 Body function dibungkus dalam `{}`. Rust mewajibkan kurung kurawal di sekitar semua body function. Gaya yang baik adalah menempatkan kurung kurawal pembuka pada baris yang sama dengan deklarasi function, dengan menambahkan satu spasi di antaranya.
 
 > Catatan: Jika kamu ingin mengikuti gaya standar di seluruh proyek Rust, kamu dapat menggunakan alat formatter otomatis bernama `rustfmt` untuk memformat kode kamu dalam gaya tertentu (lebih lanjut tentang `rustfmt` di
-> [Appendix D][devtools]<!-- ignore -->). Tim Rust telah menyertakan alat ini dalam distribusi standar Rust, seperti halnya `rustc`, jadi seharusnya sudah terinstal di komputer kamu!
+> [Lampiran D][devtools]<!-- ignore -->). Tim Rust telah menyertakan alat ini dalam distribusi standar Rust, seperti halnya `rustc`, jadi seharusnya sudah terinstal di komputer kamu!
 
 Body function `main` berisi kode berikut:
 
@@ -113,13 +113,13 @@ Ketiga, kita mengakhiri baris dengan titik koma (`;`), yang menunjukkan bahwa ex
 
 Kamu baru saja menjalankan program yang baru dibuat, jadi mari kita periksa setiap langkah dalam prosesnya.
 
-Sebelum menjalankan program Rust, kamu harus meng-compile-nya menggunakan compiler Rust dengan memasukkan perintah `rustc` dan meneruskan nama file source kamu, seperti ini:
+Sebelum menjalankan program Rust, kamu harus mengompilasinya menggunakan compiler Rust dengan memasukkan perintah `rustc` dan meneruskan nama file source kamu, seperti ini:
 
 ```console
 $ rustc main.rs
 ```
 
-Jika kamu memiliki latar belakang C atau C++, kamu akan menyadari bahwa ini mirip dengan `gcc` atau `clang`. Setelah berhasil di-compile, Rust menghasilkan sebuah binary executable.
+Jika kamu memiliki latar belakang C atau C++, kamu akan menyadari bahwa ini mirip dengan `gcc` atau `clang`. Setelah berhasil dikompilasi, Rust menghasilkan sebuah binary executable.
 
 Di Linux, macOS, dan PowerShell di Windows, kamu dapat melihat executable tersebut dengan memasukkan perintah `ls` di shell kamu:
 
@@ -145,9 +145,9 @@ $ ./main # or .\main on Windows
 
 Jika _main.rs_ kamu adalah program "Hello, world!" kamu, baris ini mencetak `Hello, world!` ke terminal kamu.
 
-Jika kamu lebih familiar dengan bahasa dinamis, seperti Ruby, Python, atau JavaScript, kamu mungkin tidak terbiasa meng-compile dan menjalankan program sebagai langkah terpisah. Rust adalah bahasa yang di-_ahead-of-time compiled_, artinya kamu dapat meng-compile sebuah program dan memberikan executable-nya kepada orang lain, dan mereka dapat menjalankannya bahkan tanpa memiliki Rust terinstal. Jika kamu memberikan seseorang file _.rb_, _.py_, atau _.js_, mereka perlu memiliki implementasi Ruby, Python, atau JavaScript terinstal (masing-masing). Tetapi dalam bahasa-bahasa tersebut, kamu hanya perlu satu perintah untuk meng-compile dan menjalankan program kamu. Semuanya adalah trade-off dalam desain bahasa.
+Jika kamu lebih familiar dengan bahasa dinamis, seperti Ruby, Python, atau JavaScript, kamu mungkin tidak terbiasa mengompilasi dan menjalankan program sebagai langkah terpisah. Rust adalah bahasa yang dikompilasi di muka (_ahead-of-time compiled_), artinya kamu dapat mengompilasi sebuah program dan memberikan executable-nya kepada orang lain, dan mereka dapat menjalankannya bahkan tanpa memiliki Rust terinstal. Jika kamu memberikan seseorang file _.rb_, _.py_, atau _.js_, mereka perlu memiliki implementasi Ruby, Python, atau JavaScript terinstal (masing-masing). Tetapi dalam bahasa-bahasa tersebut, kamu hanya perlu satu perintah untuk mengompilasi dan menjalankan program kamu. Semuanya adalah trade-off dalam desain bahasa.
 
-Hanya meng-compile dengan `rustc` sudah cukup untuk program sederhana, tetapi seiring proyek kamu berkembang, kamu akan ingin mengelola semua opsi dan memudahkan berbagi kode kamu. Selanjutnya, kita akan memperkenalkan kamu pada alat Cargo, yang akan membantu kamu menulis program Rust di dunia nyata.
+Hanya mengompilasi dengan `rustc` sudah cukup untuk program sederhana, tetapi seiring proyek kamu berkembang, kamu akan ingin mengelola semua opsi dan memudahkan berbagi kode kamu. Selanjutnya, kita akan memperkenalkan kamu pada alat Cargo, yang akan membantu kamu menulis program Rust di dunia nyata.
 
 [troubleshooting]: ch01-01-installation.html#troubleshooting
 [devtools]: appendix-04-useful-development-tools.html
